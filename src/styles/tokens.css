@@ -1,0 +1,41 @@
+:root {
+  /*Colors*/
+  --color-sea-mist: #b9ddd5;
+  --color-viridian: #478072;
+  --color-marzipan: #f3dfa5;
+  --color-link-water: #d9e7ed;
+  --color-merino: #f6f1e5;
+  --color-ceramic: #fffdf8;
+  --color-geyser: #dbe2de;
+  --color-charcoal: #2e4542;
+  --color-rose-gold: #efc8bc;
+
+  /*Font*/
+  --font-family-base: "Overpass", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /*Sizes*/
+  --font-size-micro: 12px;
+  --font-size-body: 14px;
+  --font-size-body-lg: 16px;
+  --font-size-kpi: 24px;
+  --font-size-heading: 32px;
+
+  /*Spacing*/
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /*Other*/
+  --border-card: 1px solid var(--color-charcoal);
+  --grid-size: 24px;
+  --radius-card: 0;
+  --shadow-card: 4px 4px 0 #2e454229;
+}
