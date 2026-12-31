@@ -1,4 +1,4 @@
-:body {
+body {
   font: var(--font-size-body-lg)/145% var(--font-family-base);
   color: var(--color-charcoal);
   background: var(--color-merino);
